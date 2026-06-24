@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Patrick I. Dela Riva | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h1{
+font-size:4rem;
+color:#38bdf8;
+}
+
+.hero-img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #38bdf8;
+margin:0 auto 25px;
+display:block;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-top:10px;
+color:#cbd5e1;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 25px;
+background:#38bdf8;
+color:#000;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+transform:translateY(-3px);
+}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+background:#0f172a;
+padding:15px;
+text-align:center;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:500;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+font-size:2rem;
+margin-bottom:20px;
+color:#38bdf8;
+}
+
+.about p{
+color:#d1d5db;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.skill{
+background:#1e293b;
+padding:10px 20px;
+border-radius:30px;
+}
+
+.education-card,
+.project-card{
+background:#1e293b;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+}
+
+.project-card:hover{
+transform:translateY(-5px);
+transition:.3s;
+}
+
+.contact a{
+display:block;
+color:#38bdf8;
+margin:10px 0;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+section{
+padding:60px 5%;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<div class="hero">
+<img src="profile.jpg" alt="John Patrick I. Dela Riva" class="hero-img">
+<h1>John Patrick I. Dela Riva</h1>
+<p>Aspiring Web Developer | BSIT Student</p>
+
+<a href="#contact" class="btn">
+Hire Me
+</a>
+</div>
+</header>
+
+<section id="about" class="about">
+<h2>About Me</h2>
+
+<p>
+I am a Bachelor of Science in Information Technology student with a strong interest in web development. I enjoy creating responsive websites and learning modern technologies that improve user experiences. My goal is to become a professional Web Developer and contribute to innovative digital solutions.
+</p>
+
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Basic Web Design</div>
+<div class="skill">Microsoft Office</div>
+<div class="skill">Internet Research</div>
+<div class="skill">Computer Troubleshooting</div>
+</div>
+
+<br>
+
+<h2>Soft Skills</h2>
+
+<div class="skills">
+<div class="skill">Communication</div>
+<div class="skill">Teamwork</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Adaptability</div>
+<div class="skill">Time Management</div>
+</div>
+
+</section>
+
+<section id="education">
+<h2>Education</h2>
+
+<div class="education-card">
+<h3>Bachelor of Science in Information Technology</h3>
+<p>Asian Development Foundation College</p>
+<p>4th Year – Present</p>
+</div>
+
+<div class="education-card">
+<h3>Senior High School</h3>
+<p>V & G National High School</p>
+<p>Tacloban City</p>
+</div>
+
+<div class="education-card">
+<h3>Junior High School</h3>
+<p>V & G National High School</p>
+<p>Tacloban City</p>
+</div>
+
+<div class="education-card">
+<h3>Elementary</h3>
+<p>Caibaan Elementary School</p>
+<p>Tacloban City</p>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-card">
+<h3>Gym Management System</h3>
+<p>
+Developed a front-end user interface for a gym management system focused on responsive design and user-friendly navigation.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Blind Shopping Assistance Simulator</h3>
+<p>
+Participated in the development of a simulation designed to assist visually impaired individuals during shopping activities and improve accessibility.
+</p>
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<a href="tel:09675090488">
+📞 09675090488
+</a>
+
+<a href="mailto:Johnpatrickinsignedelariva@gmail.com">
+📧 Johnpatrickinsignedelariva@gmail.com
+</a>
+
+<p>
+📍 Brgy. 95 Caibaan, Tacloban City
+</p>
+
+</section>
+
+<footer>
+<p>© 2026 John Patrick I. Dela Riva | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
